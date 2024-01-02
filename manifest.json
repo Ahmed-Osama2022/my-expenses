@@ -1,6 +1,7 @@
 {
   "short_name": "Expenses",
   "name": "My Expenses",
+  "id": "My Expenses",
   "verison": "1",
   "icons": [
       {
