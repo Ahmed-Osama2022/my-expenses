@@ -12,6 +12,7 @@ const assets = [
   '/',
   '/index.html',
   '/logo.jpeg',
+  '/ScreenshotApp.png',
   '/static/css/main.fc1102ee.css',
   '/static/css/main.fc1102ee.css.map',
   '/static/js/main.a78c0bee.js',

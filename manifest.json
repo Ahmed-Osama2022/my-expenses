@@ -3,6 +3,23 @@
   "name": "My Expenses",
   "id": "My Expenses",
   "verison": "1",
+  "screenshots": [
+    {
+     "src": "/ScreenshotApp.png",
+      "sizes": "526x640",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "My Expenses"
+    },
+    {
+      "src": "/ScreenshotApp.png",
+       "sizes": "526x640",
+       "type": "image/png",
+       "form_factor": "narrow",
+       "label": "My Expenses"
+     }
+],
+
   "icons": [
       {
         "src": "icons/manifest-icon-192.maskable.png",
