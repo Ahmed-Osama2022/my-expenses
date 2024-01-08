@@ -7,8 +7,19 @@ workbox.routing.registerRoute(
 );
 
 // const staticCacheName = 'site-static';
-const staticCacheName = 'site-static-ahmed-v9';
-const assets = ['/', '/index.html'];
+const staticCacheName = 'site-static-ahmed-v10';
+const assets = [
+  '/',
+  '/index.html',
+  '/static/js/787.b9b427e9.chunk.js',
+  '/static/js/787.b9b427e9.chunk.js.map',
+  '/static/js/main.e327521a.js',
+  '/static/js/main.e327521a.js.map',
+  '/static/css/main.fc1102ee.css',
+  '/static/css/main.fc1102ee.css.map',
+  '/logo.jpeg',
+  '/manifest.json',
+];
 
 self.addEventListener('install', (evt) => {
   // console.log('service worker has been installed');
