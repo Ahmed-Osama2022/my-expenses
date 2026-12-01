@@ -1,5 +1,5 @@
-my-expenses
-Track your personal finances with ease.
+## my-expenses
+Track your personal finances with ease. (Using Reactjs)
 
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
